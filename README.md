@@ -87,3 +87,7 @@ rs_index/
   cli.py       命令行解析与文件读写
   selftest.py  合成数据端到端自测
 ```
+
+## 许可证
+
+MIT License，详见 [LICENSE](LICENSE)。
