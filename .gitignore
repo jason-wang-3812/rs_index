@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# 运行输出
+out/
+*.tif
+*.tiff
+
+# IDE / 系统
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

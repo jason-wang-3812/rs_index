@@ -1,0 +1,2 @@
+numpy>=1.20
+rasterio>=1.3
